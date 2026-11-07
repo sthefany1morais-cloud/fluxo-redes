@@ -1,0 +1,32 @@
+{
+  "nome": "Vila Esperança (cidade fictícia)",
+  "tipo": "evacuacao",
+  "nos": [
+    {"id": "Bairro Norte", "papel": "origem", "quantidade": 40, "populacao": 300, "x": 0, "y": 3},
+    {"id": "Bairro Sul", "papel": "origem", "quantidade": 30, "populacao": 200, "x": 0, "y": 0},
+    {"id": "Cruz 1", "x": 1, "y": 3},
+    {"id": "Cruz 2", "x": 1, "y": 0},
+    {"id": "Cruz 3", "x": 2, "y": 2},
+    {"id": "Cruz 4", "x": 2, "y": 1},
+    {"id": "Cruz 5", "x": 3, "y": 3},
+    {"id": "Cruz 6", "x": 3, "y": 0},
+    {"id": "Escola", "papel": "destino", "quantidade": 35, "x": 4, "y": 3},
+    {"id": "Igreja", "papel": "destino", "quantidade": 20, "x": 4, "y": 1.5},
+    {"id": "Ginásio", "papel": "destino", "quantidade": 30, "x": 4, "y": 0}
+  ],
+  "arestas": [
+    {"de": "Bairro Norte", "para": "Cruz 1", "capacidade": 40},
+    {"de": "Bairro Sul", "para": "Cruz 2", "capacidade": 30},
+    {"de": "Cruz 1", "para": "Cruz 5", "capacidade": 20},
+    {"de": "Cruz 1", "para": "Cruz 3", "capacidade": 15},
+    {"de": "Cruz 2", "para": "Cruz 4", "capacidade": 15},
+    {"de": "Cruz 2", "para": "Cruz 6", "capacidade": 20},
+    {"de": "Cruz 3", "para": "Cruz 5", "capacidade": 10},
+    {"de": "Cruz 3", "para": "Cruz 4", "capacidade": 20, "bidirecional": true},
+    {"de": "Cruz 3", "para": "Igreja", "capacidade": 10},
+    {"de": "Cruz 4", "para": "Igreja", "capacidade": 15},
+    {"de": "Cruz 4", "para": "Cruz 6", "capacidade": 10},
+    {"de": "Cruz 5", "para": "Escola", "capacidade": 25},
+    {"de": "Cruz 6", "para": "Ginásio", "capacidade": 30}
+  ]
+}

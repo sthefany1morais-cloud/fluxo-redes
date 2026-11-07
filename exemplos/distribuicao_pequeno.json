@@ -1,0 +1,26 @@
+{
+  "nome": "Cadeia logística pequena (2 fábricas, 3 centros, 3 lojas)",
+  "tipo": "distribuicao",
+  "nos": [
+    {"id": "Fábrica 1", "papel": "origem", "quantidade": 60, "x": 0, "y": 2},
+    {"id": "Fábrica 2", "papel": "origem", "quantidade": 40, "x": 0, "y": 0},
+    {"id": "Centro A", "x": 1, "y": 3},
+    {"id": "Centro B", "x": 1, "y": 1},
+    {"id": "Centro C", "x": 1, "y": -1},
+    {"id": "Loja 1", "papel": "destino", "quantidade": 30, "x": 2, "y": 3},
+    {"id": "Loja 2", "papel": "destino", "quantidade": 40, "x": 2, "y": 1},
+    {"id": "Loja 3", "papel": "destino", "quantidade": 35, "x": 2, "y": -1}
+  ],
+  "arestas": [
+    {"de": "Fábrica 1", "para": "Centro A", "capacidade": 40},
+    {"de": "Fábrica 1", "para": "Centro B", "capacidade": 30},
+    {"de": "Fábrica 2", "para": "Centro B", "capacidade": 20},
+    {"de": "Fábrica 2", "para": "Centro C", "capacidade": 30},
+    {"de": "Centro A", "para": "Loja 1", "capacidade": 25},
+    {"de": "Centro A", "para": "Loja 2", "capacidade": 20},
+    {"de": "Centro B", "para": "Loja 2", "capacidade": 25},
+    {"de": "Centro B", "para": "Loja 3", "capacidade": 20},
+    {"de": "Centro C", "para": "Loja 3", "capacidade": 25},
+    {"de": "Centro C", "para": "Loja 2", "capacidade": 10}
+  ]
+}

@@ -1,0 +1,26 @@
+| aplicacao | vertices | arestas | algoritmo | fluxo_maximo | aumentos | tempo_ms |
+|---|---|---|---|---|---|---|
+| distribuicao | 10 | 24 | edmonds-karp | 85 | 9 | 0.047 |
+| distribuicao | 10 | 24 | dinic | 85 | 9 | 0.032 |
+| distribuicao | 30 | 84 | edmonds-karp | 323 | 27 | 0.264 |
+| distribuicao | 30 | 84 | dinic | 323 | 27 | 0.081 |
+| distribuicao | 100 | 259 | edmonds-karp | 1296 | 125 | 3.486 |
+| distribuicao | 100 | 259 | dinic | 1296 | 125 | 1.013 |
+| distribuicao | 300 | 822 | edmonds-karp | 3621 | 304 | 17.868 |
+| distribuicao | 300 | 822 | dinic | 3621 | 304 | 1.16 |
+| distribuicao | 1000 | 2787 | edmonds-karp | 13262 | 1134 | 248.691 |
+| distribuicao | 1000 | 2787 | dinic | 13262 | 1134 | 6.105 |
+| distribuicao | 2000 | 5519 | edmonds-karp | 26261 | 2293 | 1005.601 |
+| distribuicao | 2000 | 5519 | dinic | 26261 | 2293 | 14.402 |
+| evacuacao | 12 | 38 | edmonds-karp | 40 | 3 | 0.017 |
+| evacuacao | 12 | 38 | dinic | 40 | 3 | 0.031 |
+| evacuacao | 30 | 102 | edmonds-karp | 42 | 5 | 0.051 |
+| evacuacao | 30 | 102 | dinic | 42 | 5 | 0.07 |
+| evacuacao | 100 | 366 | edmonds-karp | 102 | 12 | 0.328 |
+| evacuacao | 100 | 366 | dinic | 102 | 12 | 0.481 |
+| evacuacao | 306 | 1164 | edmonds-karp | 139 | 19 | 1.829 |
+| evacuacao | 306 | 1164 | dinic | 139 | 19 | 2.468 |
+| evacuacao | 1024 | 3988 | edmonds-karp | 269 | 49 | 15.693 |
+| evacuacao | 1024 | 3988 | dinic | 269 | 49 | 15.464 |
+| evacuacao | 2025 | 7950 | edmonds-karp | 391 | 43 | 27.576 |
+| evacuacao | 2025 | 7950 | dinic | 391 | 43 | 14.799 |

@@ -1,0 +1,23 @@
+{
+  "nome": "Exemplo clássico do CLRS (fluxo máximo esperado = 23)",
+  "tipo": "generico",
+  "nos": [
+    {"id": "s", "papel": "origem", "x": 0, "y": 1},
+    {"id": "v1", "x": 1, "y": 2},
+    {"id": "v2", "x": 1, "y": 0},
+    {"id": "v3", "x": 2, "y": 2},
+    {"id": "v4", "x": 2, "y": 0},
+    {"id": "t", "papel": "destino", "x": 3, "y": 1}
+  ],
+  "arestas": [
+    {"de": "s", "para": "v1", "capacidade": 16},
+    {"de": "s", "para": "v2", "capacidade": 13},
+    {"de": "v1", "para": "v3", "capacidade": 12},
+    {"de": "v2", "para": "v1", "capacidade": 4},
+    {"de": "v2", "para": "v4", "capacidade": 14},
+    {"de": "v3", "para": "v2", "capacidade": 9},
+    {"de": "v3", "para": "t", "capacidade": 20},
+    {"de": "v4", "para": "v3", "capacidade": 7},
+    {"de": "v4", "para": "t", "capacidade": 4}
+  ]
+}

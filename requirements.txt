@@ -1,0 +1,8 @@
+# Interface web (o algoritmo em si usa apenas a biblioteca padrão do Python)
+streamlit>=1.33
+pandas>=1.5
+matplotlib>=3.5
+
+# Testes (networkx só é usado nos testes, para validação cruzada do nosso algoritmo)
+pytest>=7
+networkx>=3
